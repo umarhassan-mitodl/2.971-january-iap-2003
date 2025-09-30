@@ -1,0 +1,48 @@
+{
+  "term": "January IAP",
+  "year": "2003",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design"
+    ]
+  ],
+  "legacy_uid": "a492047a-cca3-999c-48a6-2c07c50754d3",
+  "instructors": {
+    "content": [
+      "a3082410-9898-e73b-f520-572a33c853c7"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "6a2f1ed9-c756-d1ac-c2cb-b600ee61761e",
+    "website": "2-971-2nd-summer-introduction-to-design-january-iap-2003"
+  },
+  "course_title": "2nd Summer Introduction to Design",
+  "hide_download": true,
+  "course_description": "Introduce students to the creative design process, based on the scientific method and peer review, by application of fundamental principles and learning to complete projects according to schedule and within budget. Subject relies on active learning through a major team-based design-and-build project focused on the need for a new consumer product identified by each team. Topics to be learned while teams create, design, build, and test their product ideas include formulating strategies, concepts and modules, and estimation, concept selection, machine elements, design for manufacturing, visual thinking, communication, teamwork, and professional responsibilities.\n",
+  "department_numbers": [
+    "2"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "2.971",
+  "course_image_thumbnail": {
+    "content": "158b5632-b1e6-8b17-e487-febd11d122e4",
+    "website": "2-971-2nd-summer-introduction-to-design-january-iap-2003"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [],
+  "site_uid": "60873ac0-668f-4a27-9f78-5a4e63f61e27",
+  "site_short_id": "2.971-january-iap-2003",
+  "site_url_path": "courses/2-971-2nd-summer-introduction-to-design-january-iap-2003",
+  "title": "Course Metadata"
+}
